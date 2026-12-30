@@ -1,0 +1,92 @@
+:root {
+    color-scheme: light dark;
+    --fundo: #eef1f4;
+    --cartao: #ffffff;
+    --texto: #17212b;
+    --suave: #566573;
+    --placa: #ffc821;
+    --placa-texto: #17212b;
+}
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        --fundo: #101820;
+        --cartao: #1b2631;
+        --texto: #f2f5f7;
+        --suave: #a9b7c4;
+    }
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+[hidden] { display: none !important; }
+
+body {
+    font-family: Barlow, system-ui, sans-serif;
+    background: var(--fundo);
+    color: var(--texto);
+    max-width: 28rem;
+    margin: 0 auto;
+    padding: max(1rem, env(safe-area-inset-top)) 1rem
+             max(1rem, env(safe-area-inset-bottom));
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 0.5rem;
+    margin-bottom: 1rem;
+}
+
+h1 { font-size: 1.35rem; }
+h2 { font-size: 1.1rem; margin: 1.5rem 0 0.5rem; }
+header p, li span + span, #aviso { color: var(--suave); }
+time, b { font-variant-numeric: tabular-nums; }
+
+/* Destaque: imita a placa de um ponto de ônibus */
+#destaque {
+    background: var(--placa);
+    color: var(--placa-texto);
+    border-radius: 1.5rem 1.5rem 0.5rem 0.5rem;
+    padding: 1.25rem 1.5rem;
+    text-align: center;
+    font-size: 1.1rem;
+}
+
+.numero, .placa, .espera b {
+    font-family: "Barlow Condensed", "Arial Narrow", sans-serif;
+    font-weight: 700;
+}
+
+.numero { display: block; font-size: clamp(6rem, 36vw, 10rem); line-height: 1; }
+
+.espera {
+    border-top: 3px solid var(--placa-texto);
+    margin: 0.5rem 0;
+    padding-top: 0.5rem;
+}
+
+.espera b { font-size: 3rem; }
+
+ul { list-style: none; }
+
+li {
+    display: grid;
+    grid-template-columns: auto 1fr auto;
+    align-items: center;
+    gap: 0.75rem;
+    background: var(--cartao);
+    padding: 0.75rem;
+    margin-bottom: 0.5rem;
+    border-radius: 0.5rem;
+}
+
+.placa {
+    background: var(--placa);
+    color: var(--placa-texto);
+    font-size: 1.6rem;
+    padding: 0 0.6rem;
+    border-radius: 0.35rem;
+}
+
+li b { font-size: 1.15rem; white-space: nowrap; }

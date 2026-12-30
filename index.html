@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Próximo ônibus</title>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;600&family=Barlow+Condensed:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <h1>Próximo ônibus</h1>
+    <p><time id="relogio">--:--</time> <span id="tipo-dia"></span></p>
+  </header>
+  <main>
+    <p id="aviso" role="status">Carregando horários…</p>
+    <section id="destaque" hidden></section>
+    <section id="outros" hidden>
+      <h2>Depois vêm</h2>
+      <ul id="lista"></ul>
+    </section>
+  </main>
+  <script src="js/main.js"></script>
+  <script src="js/interface.js"></script>
+</body>
+</html>
