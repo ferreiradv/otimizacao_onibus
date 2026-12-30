@@ -19,8 +19,7 @@ Aplicação web desenvolvida para facilitar a consulta e comparação dos próxi
 - JSON
 
 ## Como executar
-
-*Instruções de execução serão adicionadas conforme o desenvolvimento do projeto.*
+Atualmente o projeto está hospedado no vercel e pode ser acessado pelo link <https://otimizacaoonibus.vercel.app/>
 
 ## Estrutura do projeto
 
